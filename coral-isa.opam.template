@@ -2,6 +2,6 @@ x-ai-disclosure: "ai-generated"
 x-ai-provider: "Anthropic"
 # None of these are in opam-repository yet; pin-depends is not transitive.
 pin-depends: [
-  ["err_trace.0.2.0~dev" "git+https://github.com/TheCBaH/err_trace.git#d7765040d9cc3d024522e204866ac00ff261c4e8"]
-  ["rivet.dev" "git+https://github.com/TheCBaH/rivet.git#0858b3b2fd132fde84b4456465b2a3aee22cf637"]
+  ["err_trace.0.3.0" "git+https://github.com/TheCBaH/err_trace.git#v0.3.0"]
+  ["rivet.dev" "git+https://github.com/TheCBaH/rivet.git#2c4688bcb3bb58694ad17dc98cd2ef0084971345"]
 ]
