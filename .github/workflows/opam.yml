@@ -64,6 +64,8 @@ jobs:
       run: opam list --installed --silent rivet
     - name: resolved pins
       run: opam list --installed --columns=name,version,pin rivet err_trace elf fst ovcd unlz4 zipc
+    - name: install namespace-check
+      run: opam pin add -y namespace-check "git+https://github.com/TheCBaH/ocaml-namespace-check.git#c96e95cfada22e6c83c3d2ee8e02597b38eb88f4"
     - name: namespace check (installed coralview, coral-isa, hwfrp)
       run: opam exec -- make namespace-check NAMESPACE_LIB="$(opam var lib)"
     - name: consumer

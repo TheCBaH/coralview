@@ -124,7 +124,7 @@ namespace:
 
 namespace-check:
 	for p in coralview=Coralview coral-isa=Coral_isa hwfrp=Hwfrp; do \
-	  $(OPAM_EXEC) sh tools/namespace-check.sh --fail -q --prefix $${p#*=} --expect-libs tools/namespace.expect \
+	  $(OPAM_EXEC) namespace-check --fail -q --prefix $${p#*=} --expect-libs tools/namespace.expect \
 	    "$${p%%=*}=$(NAMESPACE_LIB)/$${p%%=*}" || exit 1; \
 	done
 

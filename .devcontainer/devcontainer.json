@@ -17,7 +17,7 @@
             // CI sets OCAML_VERSION per matrix leg.
             "version": "${localEnv:OCAML_VERSION:4.14.4}",
             // Same commits as coralview.opam's pin-depends, so make deps finds them installed.
-            "pin-packages": "zipc git+https://github.com/dbuenzli/zipc.git#06bdd5fa18449686198328127315a6bce73546a4,unlz4 git+https://github.com/TheCBaH/ocaml-unlz4.git#1b79f18cb5c7c76cb2e29a329017d78884423feb,fst git+https://github.com/TheCBaH/ocaml-fst.git#8929c8d1932390816953eb744f13801ab5728a73,ovcd git+https://github.com/TheCBaH/ovcd.git#5d76db6289ad9c03d91d417f0885141b34d3b369,err_trace git+https://github.com/TheCBaH/err_trace.git#v0.3.0,elf git+https://github.com/TheCBaH/ocaml-elf.git#2ae0113498067fd34f8858ea43e329f48f03514b",
+            "pin-packages": "zipc git+https://github.com/dbuenzli/zipc.git#06bdd5fa18449686198328127315a6bce73546a4,unlz4 git+https://github.com/TheCBaH/ocaml-unlz4.git#1b79f18cb5c7c76cb2e29a329017d78884423feb,fst git+https://github.com/TheCBaH/ocaml-fst.git#8929c8d1932390816953eb744f13801ab5728a73,ovcd git+https://github.com/TheCBaH/ovcd.git#5d76db6289ad9c03d91d417f0885141b34d3b369,err_trace git+https://github.com/TheCBaH/err_trace.git#v0.3.0,elf git+https://github.com/TheCBaH/ocaml-elf.git#2ae0113498067fd34f8858ea43e329f48f03514b,namespace-check git+https://github.com/TheCBaH/ocaml-namespace-check.git#c96e95cfada22e6c83c3d2ee8e02597b38eb88f4",
             "packages": "bytesrw cmdliner dune elf err_trace fmt jsont menhir ocamlformat#0.29.0 ovcd ppx_expect ppx_inline_test qcheck-core re",
             "ocaml-version-overrides": "dune#3.24.2@5.4.*"
         }
